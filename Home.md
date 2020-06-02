@@ -1,0 +1,4 @@
+Welcome to the ADARSH-E-COMMERCE-WEB wiki!
+# E-COMMERCE WEBSITE
+This is a an e-commerce website which contains the all the elements that are required for a website. At first, we get a login page to login or sign-up which leads the user to the explore page. The explore page contains the items and the details of the item. If a user wants to buy an item, user can either put to the cart or book directly, if the item is in stock. For the delivery, the user must be in deliverable locations, which is checked while booking. After that, there is a payment page where the user can choose either card or online payment. On successful transaction, we get a feedback page for the betterment of website.
+These details are shown in the form of UML use case diagram, sequence diagram, flowchart and wire frame.
